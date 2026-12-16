@@ -1,0 +1,4 @@
+playwright
+paramiko
+python-dotenv
+loguru
